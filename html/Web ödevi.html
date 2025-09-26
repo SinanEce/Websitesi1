@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sinan ECE</title>
+  <style>
+    :root{--accent:#0b76ef;--bg:#f7f9fc;--card:#ffffff}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, system-ui, Arial, sans-serif;background:var(--bg);color:#111}
+    header{background:linear-gradient(90deg,var(--accent),#2db5ff);color:white;padding:18px 20px}
+    .container{max-width:980px;margin:24px auto;padding:0 16px}
+    nav{display:flex;gap:12px;align-items:center}
+    .brand{font-weight:700;font-size:20px}
+    .navlinks{margin-left:auto;display:flex;gap:12px}
+    .navlinks a{color:white;text-decoration:none;padding:6px 10px;border-radius:8px}
+    .navlinks a:hover{background:rgba(255,255,255,0.12)}
+    .hero{background:var(--card);padding:20px;border-radius:12px;box-shadow:0 4px 18px rgba(15,15,15,0.06);display:flex;gap:20px;align-items:center}
+    .avatar{width:120px;height:120px;border-radius:12px;background:linear-gradient(45deg,#fff,#eee);display:flex;align-items:center;justify-content:center;font-size:28px;color:#666}
+    h1{margin:0 0 6px}
+    p.lead{margin:0;color:#444}
+    section{margin-top:18px}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:16px}
+    article.card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 22px rgba(12,12,12,0.06)}
+    aside.card{height:100%;padding:16px}
+    footer{margin-top:28px;padding:18px 20px;background:#0f1724;color:#fff;text-align:center}
+    .footer-inner{max-width:980px;margin:0 auto}
+    /* links inside page */
+    a.internal{color:var(--accent);text-decoration:none}
+    /* responsive */
+    @media (max-width:860px){.grid{grid-template-columns:1fr}.navlinks{display:none}.avatar{width:88px;height:88px}}
+    /* simple button */
+    .btn{display:inline-block;padding:8px 12px;border-radius:8px;text-decoration:none;background:var(--accent);color:white}
+    .video-wrap{position:relative;padding-top:56.25%;height:0}
+    .video-wrap iframe, .video-wrap video{position:absolute;top:0;left:0;width:100%;height:100%;border-radius:8px}
+    /* small metadata */
+    .meta{font-size:13px;color:#666;margin-top:8px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand"> Web Teknolojileri ve Programlama Ödevi</div>
+        <div class="navlinks">
+          <a href="#home">Ana Sayfa</a>
+          <a href="#about">Hakkımda</a>
+          <a href="#contact">İletişim</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="home" class="hero">
+      <div style="flex:1">
+        <h1>Sinan Ece</h1>
+
+        <p class="meta"> Bilgisayar Mühendisliği/Network and Technology HTML/CSS/JS</p>
+      </div>
+      <div class="avatar">İS</div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2 id="about">Hakkımda</h2>
+        <p>Ben Sinan Ece Süleyman Demirel Üniversitesi Bilgisayar Mühendisliği bölümü 3.sınıf öğrencisiyim.Aynı zamanda Bilgi İşlem Daire Başkanlığı Ağ ve Sistem Yönetimi biriminde kısmi zamanlı öğrenci olarak çalışmaktayım. </p>
+
+        <h3>Görsel</h3>
+        <p><img src="C:\Users\sinann\Desktop\WhatsApp Görsel 2025-09-26 saat 21.20.54_f703c533.jpg" alt="örnek görsel" style="width:50%;border-radius:8px"></p>
+
+        <h3>Video</h3>
+
+
+        <div class="video-wrap" style="margin-top:8px">
+
+            <iframe src="https://www.youtube.com/embed/JAihC30rIFA" frameborder="0" allowfullscreen></iframe>
+</div>
+
+        </div>
+
+        
+
+        
+      </article>
+
+      <aside class="card">
+        <h4>İletişim</h4>
+        <p id="contact">E-posta: <a href="mail:sinanece@hotmail.com">sinanece@hotmail.com</a></p>
+        <p>Telefon: +90 5xx xxx xxxx</p>
+
+        <h4 style="margin-top:12px">Hızlı Linkler</h4>
+        <p><a href="#about" class="internal">Hakkımda</a><br>
+      </aside>
+    </section>
+
+    <!-- Kısa kullanım notu -->
+    <section style="margin-top:18px">
+      <article class="card">
+        <h3>Linkler</h3>
+        <ul>
+          
+            <li><a href="https://www.linkedin.com/in/sinan-ece-1b268b303?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank">Linkedin Profilim</a></li>
+            <li><a href="https://github.com/SinanEce" target="_blank">Github</a></li
+        </ul>
+          </div>
+
+
+
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+
+    </div>
+  </footer>
+
+
+
+</body>
+</html>
